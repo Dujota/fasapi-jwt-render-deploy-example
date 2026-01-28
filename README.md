@@ -47,7 +47,7 @@ To deploy this FastAPI application to Render.com, follow these steps:
 1. create a `requirements.txt` file to list your dependencies. You can generate this file using pipenv:
 
    ```sh
-   pipenv lock -r > requirements.txt
+   pipenv requirements > requirements.txt
    ```
 
 2. git commit and add this to your repository and push to GitHub.
